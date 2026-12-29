@@ -1,0 +1,4 @@
+sequence_num|rule_id|new_metric_id|old_metric_id|ACTIVE_FLAG
+001|TXN_RUL_001|TXN001001||Y
+002|TXN_RUL_001|TXN001002||Y
+003|TXN_RUL_001|TXN001003||Y
